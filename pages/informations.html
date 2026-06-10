@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromoENI - Informations</title>
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+ 
+</head>
+<body>
+  <header>
+      <nav>
+        <a href="../index.html" class="nav-logo">
+          <img src="../images/logo.png" alt="Logo">
+        </a>
+
+        <span class="nav-titre">Trombinoscope 2026</span>
+      
+        <i class='bx bx-menu' id="menu-icon"></i>
+      
+      
+        <ul class="nav-liens">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="preferences.html">Préférences</a></li>
+          <li><a href="carte.html">Carte</a></li>
+          <li><a href="informations.html" class="actif">Informations</a></li>
+        </ul>
+      </nav>
+  </header>
+  <main>
+    <!-- Le contenu sera rempli par JS depuis promo.json -->
+    <div id="contenu-info"></div>
+    <div style="text-align:center;">
+      <a href="../index.html" class="btn-retour">← Retour à l'accueil</a>
+    </div>
+  </main>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/burger.js"></script>
+  <script>
+    // On charge promo.json pour récupérer les infos de la promo
+    fetch('../promo.json')
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+
+        document.getElementById('contenu-info').innerHTML = `
+          <div class="info-header">
+            <h2>★ Informations Générales ★</h2>
+            <p class="info-dates">
+              Formation du <strong>${data.dateDebut}</strong> au <strong>${data.dateFin}</strong>
+            </p>
+            <div class="badges">
+              <span class="badge">👥 Nombre d'apprenants : ${data.nbApprenants}</span>
+              <span class="badge">📅 6 mois de formation</span>
+            </div>
+          </div>
+
+          <div class="info-grille">
+            <div class="info-bloc">
+              <h3>Description</h3>
+              <p>${data.description}</p>
+            </div>
+            <div class="info-bloc">
+              <h3>Liens utiles</h3>
+              <div class="liens-utiles">
+                <a href="https://developer.mozilla.org/fr/" target="_blank">↗ MDN Web Docs</a>
+                <a href="https://openclassrooms.com" target="_blank">↗ OpenClassrooms</a>
+                <a href="https://www.freecodecamp.org" target="_blank">↗ freeCodeCamp</a>
+                <a href="https://www.theodinproject.com" target="_blank">↗ The Odin Project</a>
+                <a href="https://css-tricks.com" target="_blank">↗ CSS-Tricks</a>
+                <a href="https://stackoverflow.com" target="_blank">↗ Stack Overflow</a>
+                <a href="https://www.eni-ecole.fr" target="_blank">↗ École ENI</a>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <title>PromoENI2026 - Accueil</title>
+  <link rel="stylesheet" href="css/style.css" />
+  
+</head>
+<body>
+    <header>
+        <nav>
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="Logo" />
+          </a>
+
+          <span class="nav-titre">Trombinoscope 2026</span>
+
+          <i class='bx bx-menu' id="menu-icon"></i>
+
+          <ul class="nav-liens">
+              <li><a href="index.html" class="actif">Accueil</a></li>
+              <li><a href="pages/preferences.html">Préférences</a></li>
+              <li><a href="pages/carte.html">Carte</a></li>
+              <li><a href="pages/informations.html">Informations</a></li>
+          </ul>
+        </nav>
+    </header>  
+
+
+  <main>
+
+    <!-- En-tête : Titre + Type d'affichage -->
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem;">
+
+      <h1 class="titre-section">Liste des apprenants</h1>
+
+      <!-- Type d'affichage avec boutons RADIO (comme la maquette) -->
+      <div class="barre-affichage">
+        <span>Type affichage</span>
+
+        <!-- Radio "Liste" -->
+        <label>
+          <input type="radio" name="typeAffichage" id="radio-liste" value="liste" checked />
+          Liste
+        </label>
+
+        <!-- Radio "Cartes" -->
+        <label>
+          <input type="radio" name="typeAffichage" id="radio-cartes" value="cartes" />
+          Cartes
+        </label>
+      </div>
+
+    </div>
+
+    <!-- VUE LISTE (tableau) — affichée par défaut -->
+    <div id="zone-liste" class="vue-liste">
+      <table>
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Ville</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="tbody-apprenants">
+          <!-- Rempli automatiquement par JavaScript -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- VUE CARTES (grille) — cachée par défaut -->
+    <div id="zone-cartes" class="vue-cartes cache"></div>
+
+  </main>
+
+
+  <div class="modal-fond" id="modal" onclick="fermerModal(event)">
+    <div class="modal-boite">
+
+  
+      <button class="modal-fermer" onclick="fermerModalBtn()">✕</button>
+
+      <!-- Contenu rempli dynamiquement par JavaScript -->
+      <div id="modal-contenu"></div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 Promo ENI 2026. Tous droits réservés.</p>
+  </footer>
+    <script src="js/theme.js"></script>
+    <script src="js/burger.js"></script>
+    <script src="js/apprenants.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromoENI - Carte</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="../index.html" class="nav-logo">
+        <img src="../images/logo.png" alt="Logo">
+      </a>
+
+      <span class="nav-titre">Trombinoscope 2026</span>
+
+      <i class='bx bx-menu' id="menu-icon"></i>
+
+      <ul class="nav-liens">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="preferences.html">Préférences</a></li>
+        <li><a href="carte.html" class="actif">Carte</a></li>
+        <li><a href="informations.html">Informations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="titre-section" style="margin-bottom:1.5rem;">Carte des apprenants</h1>
+    <div id="carte"></div>
+    <p class="carte-info">📍 Les marqueurs indiquent les lieux de domicile des apprenants. Cliquez sur un marqueur pour afficher 
+       les informations.</p>
+    <a href="../index.html" class="btn-retour">← Retour à l'accueil</a>
+  </main>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/burger.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="../js/carte.js"></script>
+</body>
+</html>

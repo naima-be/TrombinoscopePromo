@@ -1,0 +1,301 @@
+{
+  "nomPromo": "DWWM 2026",
+  "dateDebut": "04/05/2026",
+  "dateFin": "23/11/2026",
+  "description": "Cette formation intensive en développement web et mobile couvre les technologies web modernes, les bases de données, et les bonnes pratiques du développement logiciel. Les apprenants acquièrent des compétences solides en HTML, CSS, JavaScript, et en développement back-end. L'objectif est de former des développeurs polyvalents, capables de concevoir et réaliser des applications web complètes, en respectant les standards d'accessibilité et de performance.",
+  "nbApprenants": 23,
+  "apprenants" : [
+    {
+      "id" : 1,
+      "nom" : "ALFONSO",
+      "prenom" : "Guillaume",
+      "ville" : "Soumoulou",
+      "avatar" : "image_ALFONSO_Guillaume.jpg",
+      "anecdotes" : " Allergique au KAHOOT (ou plus sérieusement Ancien cracheur de feu) (modifié)lundi 1 juin 2026 11:46",
+      "coordonnees": {
+        "latitude" : "43.26343",
+        "longitude" : "-0.19567"
+      }
+    },
+    {
+      "id" : 2,
+      "nom" : "BEOUCHE",
+      "prenom" : "Naima",
+      "ville": "Metz",
+      "avatar" : "BEOUCHE_Naima.jpg",
+      "anecdotes" : " Aventurière dans l’âme, je voyage comme Lara Croft… mais version vacances et sans danger. ",
+      "coordonnees": {
+        "latitude" : "49.11785",
+        "longitude" : "6.17512"
+      }
+    },
+    {
+      "id" : 3,
+      "nom" : "BOUAZZA",
+      "prenom" : "Charlotte",
+      "ville": "Lyon",
+      "avatar" : "BOUAZZA_Charlotte.jpg",
+      "anecdotes" : " Fan ultime de Buffy contre les Vampires",
+      "coordonnees": {
+        "latitude" : "45.76261",
+        "longitude" : "4.83426"
+      }
+    },
+    {
+      "id" : 4,
+      "nom" : "CELESTINI",
+      "prenom" : "David",
+      "ville": "SOLGNE",
+      "avatar" : "CELESTINI_David.jpg",
+      "anecdotes" : "On m'appelle Sinpou",
+      "coordonnees": {
+        "latitude" : "45.764043",
+        "longitude" : "4.835659"
+      }
+    },
+    {
+      "id" : 5,
+      "nom" : "CHABAB",
+      "prenom" : "Hanae",
+      "ville": "Romans-sur-Isère",
+      "avatar" : "CHABAB_Hanae.jpg",
+      "anecdotes" : "ma photo est générée par l'ia",
+      "coordonnees": {
+        "latitude" : "46.64809",
+        "longitude" : "2.70576"
+      }
+    },
+    {
+      "id" : 6,
+      "nom" : "CHABOT",
+      "prenom" : "Kendal",
+      "ville": "",
+      "avatar" : "",
+      "anecdotes" : "",
+      "coordonnees": {
+        "latitude" : "43.604652",
+        "longitude" : "1.444209"
+      }
+    },
+    {
+      "id" : 7,
+      "nom" : "CHADLI",
+      "prenom" : "Saadia",
+      "ville": "Marseille",
+      "avatar" : "CHADLI_Saadia.jpg",
+      "anecdotes" : "victime de relooking par ses nièces",
+      "coordonnees": {
+        "latitude" : "43.30248",
+        "longitude" : "5.35900"
+      }
+    },
+    {
+      "id" : 8,
+      "nom" : "CHIKH-MILOUD",
+      "prenom" : "Rahmoun",
+      "ville": "Bourges ",
+      "avatar" : "CHIKH-MILOUD_Rahmoun.jpg",
+      "anecdotes" : "Comme vous voyez sur la photo j'me prends pour Maitre Gims ou DJ Snake",
+      "coordonnees": {
+        "latitude" : "47.08107",
+        "longitude" : "2.39933"
+      }
+    },
+    
+    {
+      "id" : 9,
+      "nom" : "DURAND",
+      "prenom" : "Noah",
+      "ville": "Laval",
+      "avatar" : "DURAND_Noah.jpg",
+      "anecdotes" : "Fan inconditionnel de Sade",
+      "coordonnees": {
+        "latitude" : "48.07830",
+        "longitude" : "-0.76678"
+      }
+    },
+    {
+      "id" : 10,
+      "nom" : "EL KILANI",
+      "prenom" : "Karima",
+      "ville": "Paris",
+      "avatar" : "EL KILANI_Karima.jpg",
+      "anecdotes" : ", Parisienne qui traverse au feu rouge parfois.",
+      "coordonnees": {
+        "latitude" : 48.85702,
+        "longitude" : 2.34737
+      }
+    },
+    {
+      "id" : 11,
+      "nom" : "FASOLIN",
+      "prenom" : "Camille",
+      "ville": " Arvert",
+      "avatar" : "FASOLIN_Camille.jpg",
+      "anecdotes" : "QUand jetais en CE1, je lisais Tom -tom et nana et dans une histoire ils disaient que ceux qui avaient des lunettes étaient intelligents. Du coup, je voulais des lunettes et j'ai poussé le truc tellement loin que ma mère m'a emmené chez l'ophtalmo car je disais ne rien voir",
+      "coordonnees": {
+        "latitude" : 45.74051,
+        "longitude" : -1.12502
+      }
+    },
+    {
+      "id" : 12,
+      "nom" : "GHELAN",
+      "prenom" : "Artiom",
+      "ville": "Clichy-sous-Bois",
+      "avatar" : "GHELAN_Artiom.jpg",
+      "anecdotes" : "Anecdote: Je réfléchis tellement avant de choisir un film qu’il est déjà l’heure de dormir.",
+      "coordonnees": {
+        "latitude" : 48.91109,
+        "longitude" : 2.54480
+      }
+    },
+    {
+      "id" : 13,
+      "nom" : "LABIDI",
+      "prenom" : "Yousra",
+      "ville": "Toulon",
+      "avatar" : "LABIDI_Yousra.jpg",
+      "anecdotes" : "Rejoint la réunion une heur après",
+      "coordonnees": {
+        "latitude" : 43.12633,
+        "longitude" : 5.92709
+      }
+    },
+    {
+      "id" : 14,
+      "nom" : "LAFLUTTE",
+      "prenom" : "Julien",
+      "ville": "Tourcoing",
+      "avatar" : "LAFLUTTE_Julien.jpg",
+      "anecdotes" : " A essayé le Vademecum fluor et plante une fois, a vomi. Et la photo en dessous au cas où.",
+      "coordonnees": {
+        "latitude" : 50.72601,
+        "longitude" : 3.16492
+      }
+    },
+    {
+      "id" : 15,
+      "nom" : "MEGUIRA",
+      "prenom" : "Melanie",
+      "ville": "Vaulx-en-Velin",
+      "avatar" : "MEGUIRA_Melanie.jpg",
+      "anecdotes" : " J'ai failli être aveugle après avoir reçu une fourchette dans l'œil à 6 ans mdrrrr ",
+      "coordonnees": {
+        "latitude" : 45.78257,
+        "longitude" : 4.92187
+      }
+    },
+    {
+      "id" : 16,
+      "nom" : "MEZABER",
+      "prenom" : "Melina",
+      "ville": "Limoux",
+      "avatar" : "MEZABER_Melina.jpg",
+      "anecdotes" : "Tout le temps en retard mais je me soigne !",
+      "coordonnees": {
+        "latitude" : 43.05415,
+        "longitude" : 2.21583
+      }
+    },
+    {
+      "id" : 17,
+      "nom" : "MILLAUD",
+      "prenom" : "Lionel",
+      "ville": "Bordeaux",
+      "avatar" : "MILLAUD_Lionel.jpg",
+      "anecdotes" : "Je suis DJ à côté, avec encore peu de dates pour le moment ça se développe lentement mais surement j'espère ",
+      "coordonnees": {
+        "latitude" : 44.84181,
+        "longitude" : -0.58344
+      }
+    },
+    {
+      "id" : 18,
+      "nom" : "PARENT-BERT",
+      "prenom" : "Kentin",
+      "ville": "Bourgoin-Jallieu",
+      "avatar" : "PARENT-BERT_Kentin.jpg",
+      "anecdotes" : "Se plaint de ne plus avoir d'argent : achète un collector quand il sort, « Ça devrait prendre cinq minutes. » *Trois heures plus tard  « Bon, au moins j'ai appris quelque chose. »",
+      "coordonnees": {
+        "latitude" : 45.59724,
+        "longitude" : 5.27026
+      }
+    },
+    {
+      "id" : 19,
+      "nom" : "PIERRE",
+      "prenom" : "Remi",
+      "ville": "Malansac",
+      "avatar" : "PIERRE_Remi.jpg",
+      "anecdotes" : "Cuisinier hors pair qui mange des pâtes au beurre, Se déguise en sorcière pour halloween",
+      "coordonnees": {
+        "latitude" : 47.67757,
+        "longitude" : -2.29826
+      }
+    },
+    {
+      "id" : 20,
+      "nom" : "RIMIZE",
+      "prenom" : "Yoan",
+      "ville": "",
+      "avatar" : "",
+      "anecdotes" : "",
+      "coordonnees": {
+        "latitude" : 47.218371,
+        "longitude" : -1.553621
+      }
+    },
+    {
+      "id" : 21,
+      "nom" : "SICOT",
+      "prenom" : "Gatien",
+      "ville": "Aurillac",
+      "avatar" : "SICOT_Gatien.jpg",
+      "anecdotes" : "n'a pas de photo de lui, Regarde l'intégrale de Rick and Morty en boucle",
+      "coordonnees": {
+        "latitude" : 44.93374,
+        "longitude" : 2.44725
+      }
+    },
+    {
+      "id" : 22,
+      "nom" : "Morel",
+      "prenom" : "Sophie",
+      "ville": "Montpellier",
+      "avatar" : "",
+      "anecdotes" : "",
+      "coordonnees": {
+        "latitude" : 43.61075,
+        "longitude" : 3.87829
+      }
+    },
+    {
+      "id" : 23,
+      "nom" : "Fournier",
+      "prenom" : "Alexandre",
+      "ville": "Lyon",
+      "avatar" : "",
+      "anecdotes" : "",
+      "coordonnees": {
+        "latitude" : 45.76427,
+        "longitude" : 4.83392
+      }
+    },
+    {
+      "id" : 24,
+      "nom" : "Girard",
+      "prenom" : "Camille",
+      "ville": "Paris",
+      "avatar" : "",
+      "anecdotes" : "",
+      "coordonnees": {
+        "latitude" : 48.85747,
+        "longitude" : 2.35527
+      }
+    }
+
+  ]
+}
+
+

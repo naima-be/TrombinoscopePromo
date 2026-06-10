@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromoENI - Préférences</title>
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .pref-carte {
+      background: var(--fond-carte);
+      border: 1px solid var(--bordure);
+      border-radius: 14px;
+      padding: 2.5rem;
+      max-width: 540px;
+      margin: 0 auto;
+      box-shadow: 0 4px 25px var(--ombre);
+    }
+
+    .pref-groupe { 
+      margin-bottom: 2rem;
+     }
+
+    .pref-label  { 
+      display: block; 
+      font-weight: 600; 
+      color: var(--texte); 
+      margin-bottom: 0.8rem; 
+    }
+
+
+    .pref-aide   { 
+      font-size: 0.8rem;
+       color: var(--texte-doux); 
+       margin-top: 0.4rem; 
+      }
+
+
+    /* Select thème */
+    .pref-select {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      border: 1.5px solid var(--bordure);
+      border-radius: 8px;
+      background: var(--fond);
+      color: var(--texte);
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    .pref-select:focus { 
+      outline: none; 
+      border-color: var(--accent); 
+    }
+
+    /* Options radio */
+    .radio-option {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 0.9rem 1rem;
+      border: 1.5px solid var(--bordure);
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 0.7rem;
+      transition: all 0.2s;
+      color: var(--texte);
+    }
+
+
+    .radio-option:hover { 
+      border-color: var(--accent); 
+      background: var(--survol); 
+    }
+
+
+    .radio-option input[type="radio"] { 
+      accent-color: var(--accent);
+      width: 18px; height: 18px;
+      cursor: pointer; 
+    }
+
+
+    .radio-option.selectionnee { 
+      border-color: var(--accent); 
+      background: rgba(88,166,255,0.08);
+     }
+
+
+    .pref-boutons { 
+      display: flex; 
+      gap: 1rem;
+      margin-top: 2rem; 
+    }
+
+    .btn-enregistrer {
+      padding: 0.7rem 2rem;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-enregistrer:hover {
+      background: var(--accent2); 
+  
+    }
+
+
+    .btn-retour {
+      padding: 0.7rem 1.5rem;
+      background: transparent;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex; 
+      align-items: center;
+      transition: all 0.2s;
+    }
+
+
+    .btn-retour:hover { 
+      background: rgba(88,166,255,0.1);
+    }
+
+    .message-ok {
+      display: none;
+      padding: 0.8rem 1rem;
+      background: rgba(0,200,100,0.15);
+      border: 1px solid rgba(0,200,100,0.4);
+      border-radius: 8px;
+      color: #2ea04d;
+      font-weight: 600;
+      margin-top: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+      <nav>
+        <a href="../index.html" class="nav-logo">
+          <img src="../images/logo.png" alt="Logo" />
+        </a>
+
+        <span class="nav-titre">Trombinoscope 2026</span>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <ul class="nav-liens">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="preferences.html" class="actif">Préférences</a></li>
+          <li><a href="carte.html">Carte</a></li>
+          <li><a href="informations.html">Informations</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <main>
+    <h1 class="titre-section" style="margin-bottom:2rem;">Préférences du site</h1>
+
+    <div class="pref-carte">
+
+      <!-- Choix du thème -->
+      <div class="pref-groupe">
+        <label class="pref-label" for="select-theme">Thème du site</label>
+        <select class="pref-select" id="select-theme">
+          <option value="clair"> Clair</option>
+          <option value="sombre"> Sombre</option>
+        </select>
+        <p class="pref-aide">Le thème sera appliqué sur toutes les pages du site.</p>
+      </div>
+
+      <!-- Choix du format d'affichage -->
+      <div class="pref-groupe">
+        <span class="pref-label">Format d'affichage de la liste des apprenants</span>
+
+        <label class="radio-option" id="label-liste">
+          <input type="radio" name="affichage" value="liste" id="radio-pref-liste" />
+          Liste (Tableau)
+        </label>
+
+        <label class="radio-option" id="label-cartes">
+          <input type="radio" name="affichage" value="cartes" id="radio-pref-cartes" />
+          Cartes (Grille)
+        </label>
+      </div>
+
+      <!-- Boutons -->
+      <div class="pref-boutons">
+        <a href="../index.html" class="btn-retour">← Retour</a>
+        <button class="btn-enregistrer" onclick="enregistrer()">Enregistrer</button>
+      </div>
+
+      <div class="message-ok" id="message-ok">✓ Préférences enregistrées !</div>
+
+    </div>
+  </main>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/burger.js"></script>
+  <script src="../js/preferences.js"></script>
+</body>
+</html>
